@@ -20,7 +20,7 @@ body {
 
 nav {
 	width: 100%;
-	background-color: #FFFFFF;
+	background-color: var(--primary-background-color);
 }
 
 nav > ul {
@@ -71,7 +71,7 @@ nav > ul li svg {
 }
 
 #product {
-	padding: 0 15px 10px;
+	padding: 0 20px 10px;
 	display: flex;
 }
 
@@ -255,7 +255,7 @@ nav > ul li svg {
 	text-align: center;
 	width: 100%;
 	background-color: #0071E3;
-	color: #FFFFFF;
+	color: var(--primary-background-color);
 	border: none;
 	border-radius: 0.625rem;
 	cursor: pointer;
@@ -350,15 +350,28 @@ nav > ul li svg {
 	nav > ul > #nav-links {
 		width: 350px;
 		height: 100dvh;
-		display: none;
+		display: flex;
 		flex-direction: column;
 		justify-content: flex-start;
 		align-items: flex-start;
 		position: fixed;
 		top: 0;
+		right: -100%;
+		z-index: 1000;
+		background-color: #DDD;
+		transition: right 0.3s ease-in;
+	}
+	
+	nav > ul > #nav-links.open {
 		right: 0;
-		z-index: 999;
-		background-color: #DDDDDD;
+	}
+	
+	#overlay:has(+ nav > ul > #nav-links.open) {
+		width: 100%;
+		height: 100%;
+		position: absolute;
+		background-color: rgba(0, 0, 0, 0.5);
+		z-index: 998;
 	}
 	
 	nav > ul #close-menu-button {

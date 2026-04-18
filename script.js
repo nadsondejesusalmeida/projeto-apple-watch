@@ -50,13 +50,13 @@ let selectedImage = 1;
 let selectedColor = 1;
 
 function closeMenu() {
-	navLinks.style.display = 'none';
-	document.querySelector('body').style.overflow = 'auto';
+	navLinks.classList.remove('open');
+	document.body.style.overflow = 'auto';
 }
 
 function openMenu() {
-	navLinks.style.display = 'flex';
-	document.querySelector('body').style.overflow = 'hidden';
+	navLinks.classList.add('open');
+	document.body.style.overflow = 'hidden';
 }
 
 function showOrHideMenu() {

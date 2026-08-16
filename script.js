@@ -85,7 +85,7 @@ function updateSelectedImage() {
 	
 	selectedImage = parseInt(selectedImageOption);
 	
-	imageVisualization.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-${selectedImage}.jpeg`;
+	imageVisualization.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-${selectedImage}.png`;
 }
 
 function updateSelectedColor() {
@@ -96,9 +96,9 @@ function updateSelectedColor() {
 	productTitle.innerText = `Pulseira loop esportiva ${colorOptions[selectedColor].name.toLowerCase()} para caixa de ${sizeOptions[selectedSize]}`;
 	selectedColorName.innerText = `Cor: ${colorOptions[selectedColor].name}`;
 	
-	imageVisualization.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-${selectedImage}.jpeg`;
+	imageVisualization.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-${selectedImage}.png`;
 	
-	imageOption0.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-0.jpeg`;
-	imageOption1.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-1.jpeg`;
-	imageOption2.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-2.jpeg`;
+	imageOption0.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-0.png`;
+	imageOption1.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-1.png`;
+	imageOption2.src = `images/color-options/${colorOptions[selectedColor].imageFolderName}/imagem-2.png`;
 }

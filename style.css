@@ -1,21 +1,16 @@
-@charset 'UTF-8';
-
 @font-face {
   font-family: "San Francisco";
   font-weight: 400;
   src: url("https://applesocial.s3.amazonaws.com/assets/styles/fonts/sanfrancisco/sanfranciscodisplay-regular-webfont.woff");
 }
 
-* {
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
+body {
+	font-family: 'San Francisco';
 }
 
-body {
-	width: 100vw;
-	min-height: 100dvh;
-	font-family: 'San Francisco';
+#open-menu-button,
+#close-menu-button {
+	color: var(--primary-text-color);
 }
 
 nav {
@@ -52,7 +47,7 @@ nav > ul li:not(#logo) {
 }
 
 nav > ul li:not(#logo):hover {
-	background-color: #F0F0F0;
+	background-color: var(--secondary-background-color);
 }
 
 nav > ul #logo {
@@ -60,6 +55,7 @@ nav > ul #logo {
 	justify-content: flex-start;
 	align-items: center;
 	gap: 10px;
+	color: var(--primary-text-color);
 }
 
 nav > ul #logo p {
@@ -147,12 +143,14 @@ nav > ul li svg {
 
 #options ul li label img {
 	width: 2rem;
-	mix-blend-mode: color;
+	background-color: var(--primary-text-color);
+	border-radius: 50%;
 }
 
 #options ul li input[type="radio"]:checked + label {
 	border-radius: 50%;
 	border: 0.125rem solid #0066CC;
+	overflow: hidden;
 }
 
 #carbon-label {
@@ -218,7 +216,7 @@ nav > ul li svg {
 
 #secondary-information {
 	font-size: 0.75rem;
-	color: #6E6E73;
+	color: var(--secondary-text-color);
 }
 
 #delivery {
@@ -284,20 +282,20 @@ nav > ul li svg {
 	margin: 0 0 0 5rem;
 	flex-grow: 0;
 	flex-basis: 66.66%;
+	gap: 10px;
 }
 
 #image-visualization {
+	background-color: var(--primary-text-color);
+	border-radius: 20px;
 	transition: transform 0.5s ease-in-out;
 }
 
 #select-image {
 	display: flex;
 	justify-content: center;
+	gap: 1rem;
 	list-style-type: none;
-}
-
-#select-image li {
-	padding: 0 1rem 0 0;
 }
 
 #select-image input {
@@ -305,7 +303,7 @@ nav > ul li svg {
 }
 
 #select-image input[type="radio"]:checked + label > img {
-	border-color: #D2D2D6;
+	border-color: var(--tertiary-text-color);
 }
 
 #select-image label:hover {
@@ -333,6 +331,21 @@ nav > ul li svg {
 	transform: scale(0.9);
 }
 
+#theme-color-button {
+	width: 50px;
+	height: 50px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	background-color: var(--primary-text-color);
+	color: var(--primary-background-color);
+	border: none;
+	border-radius: 50%;
+}
+
 @media screen and (max-width: 400px) {
 	#nav-links {
 		width: 400px;
@@ -358,7 +371,7 @@ nav > ul li svg {
 		top: 0;
 		right: -100%;
 		z-index: 1000;
-		background-color: #DDD;
+		background-color: var(--secondary-background-color);
 		transition: right 0.3s ease-in;
 	}
 	

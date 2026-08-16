@@ -51,6 +51,7 @@ nav > ul li:not(#logo):hover {
 }
 
 nav > ul #logo {
+	font-size: 16px;
 	display: flex;
 	justify-content: flex-start;
 	align-items: center;
@@ -286,8 +287,6 @@ nav > ul li svg {
 }
 
 #image-visualization {
-	background-color: var(--primary-text-color);
-	border-radius: 20px;
 	transition: transform 0.5s ease-in-out;
 }
 
@@ -344,6 +343,11 @@ nav > ul li svg {
 	color: var(--primary-background-color);
 	border: none;
 	border-radius: 50%;
+}
+
+#theme-color-button .icon {
+	width: 20px;
+	height: 20px;
 }
 
 @media screen and (max-width: 400px) {

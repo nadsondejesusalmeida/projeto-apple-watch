@@ -10,6 +10,7 @@ body {
 
 #open-menu-button,
 #close-menu-button {
+	font-size: 1.5em;
 	color: var(--primary-text-color);
 }
 
